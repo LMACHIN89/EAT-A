@@ -1,5 +1,5 @@
 {
-  "extracted_at": "23/11/2026 20:43",
+  "extracted_at": "30/11/2026 11:54",
   "current_season": "TOL 2026",
   "seasons": [
     "TOL 2026",
@@ -2037,7 +2037,7 @@
         "id": "7fcafcdf-42e2-415b-adbd-d4126fa473d7",
         "name": "Amaru Araujo",
         "cedula": "14363241",
-        "elo": 297.43,
+        "elo": 306.72,
         "seasons": [
           "TOL 2026",
           "TOL 2026 (5)"
@@ -2048,7 +2048,7 @@
         "id": "aa52bc97-4b50-427f-86db-54ccf95bdd43",
         "name": "Carlos Azocar",
         "cedula": "13128330",
-        "elo": 238.54,
+        "elo": 265.18,
         "seasons": [
           "TOL 2026",
           "TOL 2026 (5)"
@@ -2059,7 +2059,7 @@
         "id": "bdd9972b-b414-4d9b-9fa2-4743e4b8d5b2",
         "name": "Cesar Brito",
         "cedula": "12094539",
-        "elo": 196.59,
+        "elo": 234.08,
         "seasons": [
           "TOL 2026",
           "TOL 2026 (5)"
@@ -2180,7 +2180,7 @@
         "id": "bdc5731d-a0aa-4e03-8180-2ad3a10a9c35",
         "name": "Michael Sosa",
         "cedula": "16096639",
-        "elo": 268.93,
+        "elo": 278.22,
         "seasons": [
           "TOL 2026",
           "TOL 2026 (5)"
@@ -2191,7 +2191,7 @@
         "id": "67c735ad-0bb4-4f44-85e6-1379dd159c18",
         "name": "Miguel La Rosa",
         "cedula": "24591336",
-        "elo": 227.98,
+        "elo": 254.62,
         "seasons": [
           "TOL 2026",
           "TOL 2026 (5)"
@@ -2224,7 +2224,7 @@
         "id": "c6e235b5-da5f-4f4d-ad9a-4ed26f5a915b",
         "name": "Sebastian Vera",
         "cedula": "23626568",
-        "elo": 229.2,
+        "elo": 266.69,
         "seasons": [
           "TOL 2026",
           "TOL 2026 (5)"
@@ -2832,7 +2832,7 @@
         "id": "83f9bcd5-6841-4ce2-9590-beeb5020a124",
         "name": "Andres Hernandez",
         "cedula": "16413969",
-        "elo": 287.66,
+        "elo": 261.02,
         "seasons": [
           "TOL 2026",
           "TOL 2026 (5)",
@@ -2862,7 +2862,7 @@
         "id": "941b2fa2-c683-4b23-9eb5-8df35f48a3c8",
         "name": "Ernesto Giannattasio",
         "cedula": "26254406",
-        "elo": 205.98,
+        "elo": 196.69,
         "seasons": [
           "TOL 2026",
           "TOL 2026 (5)",
@@ -2952,7 +2952,7 @@
         "id": "7a1ae8a1-c7ee-439c-b060-4c55b0c90be5",
         "name": "Jose Daniel Guilarte",
         "cedula": "32358510",
-        "elo": 319.37,
+        "elo": 292.73,
         "seasons": [
           "TOL 2026",
           "TOL 2026 (5)",
@@ -2982,7 +2982,7 @@
         "id": "5048c00c-84db-436b-8996-864f64aec538",
         "name": "Rafael Rodriguez",
         "cedula": "10523224",
-        "elo": 280.72,
+        "elo": 271.43,
         "seasons": [
           "TOL 2026",
           "TOL 2026 (5)",
@@ -3012,7 +3012,7 @@
         "id": "da1b9e72-93a9-4657-a6d5-ef2bd6d54786",
         "name": "Tomas Montana",
         "cedula": "16971890",
-        "elo": 245.71,
+        "elo": 208.22,
         "seasons": [
           "TOL 2026",
           "TOL 2026 (5)",
@@ -3027,7 +3027,7 @@
         "id": "717b4dc7-4935-4f45-af98-e05a102e5690",
         "name": "Udon Yepes",
         "cedula": "11738592",
-        "elo": 284.97,
+        "elo": 247.48,
         "seasons": [
           "TOL 2026",
           "TOL 2026 (5)",
@@ -7374,6 +7374,120 @@
   },
   "matches": [
     {
+      "id": "01a2058b-f58a-72cc-b781-f8ae335e1ef6",
+      "season": "TOL 2026",
+      "phase": "{'type': 'elimination', 'is_elimination': True, 'round': 'final'}",
+      "round": "Final",
+      "is_playoff": true,
+      "bracket_stage": "Final",
+      "status": "completed",
+      "venue_name": "San Luis",
+      "date": "2026-11-29",
+      "local_team": "Pan de Azucar C",
+      "visitor_team": "Coronado A",
+      "local_score": 3,
+      "visitor_score": 0,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Amaru Araujo",
+            "Michael Sosa"
+          ],
+          "visitor_players": [
+            "Ernesto Giannattasio",
+            "Rafael Rodriguez"
+          ],
+          "sets_local": [
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Cesar Brito",
+            "Sebastian Vera"
+          ],
+          "visitor_players": [
+            "Udon Yepes",
+            "Tomas Montana"
+          ],
+          "sets_local": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Miguel La Rosa",
+            "Carlos Azocar"
+          ],
+          "visitor_players": [
+            "Jose Daniel Guilarte",
+            "Andres Hernandez"
+          ],
+          "sets_local": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Jose Goncalvez",
+            "Guillermo Haddad"
+          ],
+          "visitor_players": [
+            "Wilmer Valera",
+            "Francisco Gonzalez"
+          ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Duwaldo Merchan",
+            "Jonathan Marini"
+          ],
+          "visitor_players": [
+            "Giovanni Belli",
+            "Daniel López"
+          ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
+        }
+      ]
+    },
+    {
       "id": "01a1e252-dcdc-7015-9866-495d605b1dc6",
       "season": "TOL 2026",
       "phase": "{'type': 'elimination', 'is_elimination': True, 'round': 'semifinal'}",
@@ -8384,6 +8498,124 @@
       ]
     },
     {
+      "id": "01a19e9e-68e3-71a2-94a8-f9bdc9e786ce",
+      "season": "TOL 2026",
+      "phase": "{'type': 'elimination', 'is_elimination': True, 'round': 'round_16'}",
+      "round": "Jornada 100",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 100",
+      "status": "completed",
+      "venue_name": "Monteclaro",
+      "date": "2026-11-08",
+      "local_team": "Monteclaro",
+      "visitor_team": "Mampote",
+      "local_score": 3,
+      "visitor_score": 0,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Juancarlos Lares",
+            "Joao Figueira"
+          ],
+          "visitor_players": [
+            "Gerardo Villarroel",
+            "Gerardo Labrador"
+          ],
+          "sets_local": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Arturo Ornes",
+            "Donaldo Arenas"
+          ],
+          "visitor_players": [
+            "Anecto Paredes",
+            "Cesar Diaz"
+          ],
+          "sets_local": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Victor Masso",
+            "Anderson Partidas"
+          ],
+          "visitor_players": [
+            "Ivan Rondon",
+            "Fernando Plaza"
+          ],
+          "sets_local": [
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              10,
+              4
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Gabriel Pachon",
+            "Alfonso Pinate"
+          ],
+          "visitor_players": [
+            "Carlos Vargas",
+            "Luis Carvallo"
+          ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Jesús Lossada",
+            "Julián Brito"
+          ],
+          "visitor_players": [
+            "Nestor Blanco",
+            "Freddy Gonzalez"
+          ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
+        }
+      ]
+    },
+    {
       "id": "01a19e9e-68a6-72a2-9896-73c4932b5a28",
       "season": "TOL 2026",
       "phase": "{'type': 'elimination', 'is_elimination': True, 'round': 'round_16'}",
@@ -8726,102 +8958,102 @@
       ]
     },
     {
-      "id": "01a19e9e-68e3-71a2-94a8-f9bdc9e786ce",
+      "id": "01a19e9e-68be-723a-9c6d-b39b0adf4ed2",
       "season": "TOL 2026",
       "phase": "{'type': 'elimination', 'is_elimination': True, 'round': 'round_16'}",
       "round": "Jornada 100",
       "is_playoff": true,
       "bracket_stage": "Jornada 100",
       "status": "completed",
-      "venue_name": "Monteclaro",
+      "venue_name": "San Luis",
       "date": "2026-11-08",
-      "local_team": "Monteclaro",
-      "visitor_team": "Mampote",
-      "local_score": 3,
-      "visitor_score": 0,
+      "local_team": "San Luis A",
+      "visitor_team": "Dorado Country Club A",
+      "local_score": 0,
+      "visitor_score": 3,
       "doubles": [
         {
           "pos": "D1",
           "local_players": [
-            "Juancarlos Lares",
-            "Joao Figueira"
+            "Daniel Muro",
+            "Eddy Martinez"
           ],
           "visitor_players": [
-            "Gerardo Villarroel",
-            "Gerardo Labrador"
+            "Carlos Grillet",
+            "Ronald Mesa"
           ],
           "sets_local": [
             [
-              6,
-              3
-            ],
-            [
-              6,
-              2
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Arturo Ornes",
-            "Donaldo Arenas"
-          ],
-          "visitor_players": [
-            "Anecto Paredes",
-            "Cesar Diaz"
-          ],
-          "sets_local": [
-            [
-              6,
-              2
-            ],
-            [
-              6,
-              2
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Victor Masso",
-            "Anderson Partidas"
-          ],
-          "visitor_players": [
-            "Ivan Rondon",
-            "Fernando Plaza"
-          ],
-          "sets_local": [
-            [
-              4,
+              2,
               6
             ],
             [
               6,
-              2
-            ],
-            [
-              10,
-              4
+              7
             ]
           ],
           "walkover": false,
-          "winner_side": "local"
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Arturo Guevara",
+            "Juan Francisco Perez"
+          ],
+          "visitor_players": [
+            "Anthony Sanchez",
+            "Luis Jr Tortabu"
+          ],
+          "sets_local": [
+            [
+              3,
+              6
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              4,
+              10
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Andres Lares",
+            "Hugo Barboza"
+          ],
+          "visitor_players": [
+            "Jesus Camacho",
+            "Jose Ribeiro"
+          ],
+          "sets_local": [
+            [
+              5,
+              7
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
         },
         {
           "pos": "D4",
           "local_players": [
-            "Gabriel Pachon",
-            "Alfonso Pinate"
+            "Jesus Genis Gonzalez",
+            "Pietro Gebran"
           ],
           "visitor_players": [
-            "Carlos Vargas",
-            "Luis Carvallo"
+            "Antonio Maiorano",
+            "Orangel Perez"
           ],
           "sets_local": [],
           "walkover": false,
@@ -8830,12 +9062,12 @@
         {
           "pos": "D5",
           "local_players": [
-            "Jesús Lossada",
-            "Julián Brito"
+            "Edgar Daniel Sanchez",
+            "Hector Montero"
           ],
           "visitor_players": [
-            "Nestor Blanco",
-            "Freddy Gonzalez"
+            "Giovanni Sutera",
+            "Andres Hernandez"
           ],
           "sets_local": [],
           "walkover": false,
@@ -8967,124 +9199,6 @@
           "visitor_players": [
             "Nehomar Torres",
             "Mario Matos"
-          ],
-          "sets_local": [],
-          "walkover": false,
-          "winner_side": null
-        }
-      ]
-    },
-    {
-      "id": "01a19e9e-68be-723a-9c6d-b39b0adf4ed2",
-      "season": "TOL 2026",
-      "phase": "{'type': 'elimination', 'is_elimination': True, 'round': 'round_16'}",
-      "round": "Jornada 100",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 100",
-      "status": "completed",
-      "venue_name": "San Luis",
-      "date": "2026-11-08",
-      "local_team": "San Luis A",
-      "visitor_team": "Dorado Country Club A",
-      "local_score": 0,
-      "visitor_score": 3,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Daniel Muro",
-            "Eddy Martinez"
-          ],
-          "visitor_players": [
-            "Carlos Grillet",
-            "Ronald Mesa"
-          ],
-          "sets_local": [
-            [
-              2,
-              6
-            ],
-            [
-              6,
-              7
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Arturo Guevara",
-            "Juan Francisco Perez"
-          ],
-          "visitor_players": [
-            "Anthony Sanchez",
-            "Luis Jr Tortabu"
-          ],
-          "sets_local": [
-            [
-              3,
-              6
-            ],
-            [
-              6,
-              1
-            ],
-            [
-              4,
-              10
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Andres Lares",
-            "Hugo Barboza"
-          ],
-          "visitor_players": [
-            "Jesus Camacho",
-            "Jose Ribeiro"
-          ],
-          "sets_local": [
-            [
-              5,
-              7
-            ],
-            [
-              1,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Jesus Genis Gonzalez",
-            "Pietro Gebran"
-          ],
-          "visitor_players": [
-            "Antonio Maiorano",
-            "Orangel Perez"
-          ],
-          "sets_local": [],
-          "walkover": false,
-          "winner_side": null
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Edgar Daniel Sanchez",
-            "Hector Montero"
-          ],
-          "visitor_players": [
-            "Giovanni Sutera",
-            "Andres Hernandez"
           ],
           "sets_local": [],
           "walkover": false,
@@ -9225,6 +9339,129 @@
       ]
     },
     {
+      "id": "01a0869e-cdea-73fa-b20a-915dc4ba9117",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 7",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 7",
+      "status": "completed",
+      "venue_name": "El Dorado",
+      "date": "2026-11-01",
+      "local_team": "Dorado Country Club B",
+      "visitor_team": "Coronado B",
+      "local_score": 2,
+      "visitor_score": 2,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Luis Boada",
+            "Luis Carlos Mejias"
+          ],
+          "visitor_players": [
+            "Carlos Montero",
+            "Jose Capuano"
+          ],
+          "sets_local": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Hugo Novelli",
+            "Victor Salas"
+          ],
+          "visitor_players": [
+            "Gonzalo Escobar",
+            "William Ruiz"
+          ],
+          "sets_local": [
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Jose Araujo",
+            "Ernesto Marques"
+          ],
+          "visitor_players": [
+            "Por definir",
+            "Por definir"
+          ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Edgar Suarez",
+            "Henry Perez"
+          ],
+          "visitor_players": [
+            "Alfonso Vasquez",
+            "Victor Peña"
+          ],
+          "sets_local": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "William Ramón Tellez",
+            "Jesus Aristimuño"
+          ],
+          "visitor_players": [
+            "Carlos Natera",
+            "Kheder Ali"
+          ],
+          "sets_local": [
+            [
+              4,
+              6
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        }
+      ]
+    },
+    {
       "id": "01a08694-6844-73ae-a7e5-59280eb879d9",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
@@ -9357,34 +9594,34 @@
       ]
     },
     {
-      "id": "01a0869e-cdea-73fa-b20a-915dc4ba9117",
+      "id": "01a08694-1dd0-7199-bb34-5aa371a65a92",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
       "round": "Jornada 7",
       "is_playoff": true,
       "bracket_stage": "Jornada 7",
       "status": "completed",
-      "venue_name": "El Dorado",
+      "venue_name": "Pan de Azucar",
       "date": "2026-11-01",
-      "local_team": "Dorado Country Club B",
-      "visitor_team": "Coronado B",
-      "local_score": 2,
-      "visitor_score": 2,
+      "local_team": "Pan de Azucar C",
+      "visitor_team": "Dorado Country Club A",
+      "local_score": 3,
+      "visitor_score": 1,
       "doubles": [
         {
           "pos": "D1",
           "local_players": [
-            "Luis Boada",
-            "Luis Carlos Mejias"
+            "Jose Goncalvez",
+            "Guillermo Haddad"
           ],
           "visitor_players": [
-            "Carlos Montero",
-            "Jose Capuano"
+            "Andres Hernandez",
+            "Carlos Grillet"
           ],
           "sets_local": [
             [
               6,
-              3
+              4
             ],
             [
               6,
@@ -9397,35 +9634,35 @@
         {
           "pos": "D2",
           "local_players": [
-            "Hugo Novelli",
-            "Victor Salas"
+            "Jose Antonio Zambrano",
+            "wilmer Chacon"
           ],
           "visitor_players": [
-            "Gonzalo Escobar",
-            "William Ruiz"
+            "Eduardo Barbosa",
+            "Carlos Rincon"
           ],
           "sets_local": [
             [
-              2,
-              6
+              6,
+              2
             ],
             [
-              3,
-              6
+              6,
+              4
             ]
           ],
           "walkover": false,
-          "winner_side": "visitor"
+          "winner_side": "local"
         },
         {
           "pos": "D3",
           "local_players": [
-            "Jose Araujo",
-            "Ernesto Marques"
+            "Miguel La Rosa",
+            "Javier Hernandez"
           ],
           "visitor_players": [
-            "Por definir",
-            "Por definir"
+            "Giovanni Sutera",
+            "Andres Rivas"
           ],
           "sets_local": [],
           "walkover": false,
@@ -9434,17 +9671,17 @@
         {
           "pos": "D4",
           "local_players": [
-            "Edgar Suarez",
-            "Henry Perez"
+            "Amaru Araujo",
+            "Michael Sosa"
           ],
           "visitor_players": [
-            "Alfonso Vasquez",
-            "Victor Peña"
+            "Anthony Sanchez",
+            "Luis Jr Tortabu"
           ],
           "sets_local": [
             [
               6,
-              1
+              4
             ],
             [
               6,
@@ -9457,17 +9694,17 @@
         {
           "pos": "D5",
           "local_players": [
-            "William Ramón Tellez",
-            "Jesus Aristimuño"
+            "Carlos Azocar",
+            "Duwaldo Merchan"
           ],
           "visitor_players": [
-            "Carlos Natera",
-            "Kheder Ali"
+            "Ronald Mesa",
+            "Jose Ribeiro"
           ],
           "sets_local": [
             [
-              4,
-              6
+              5,
+              7
             ],
             [
               4,
@@ -9480,34 +9717,34 @@
       ]
     },
     {
-      "id": "01a08688-9689-73fd-8764-a0078892fd35",
+      "id": "01a0869f-13b9-717f-907a-6607a4c4d554",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
       "round": "Jornada 7",
       "is_playoff": true,
       "bracket_stage": "Jornada 7",
       "status": "completed",
-      "venue_name": "Coronado",
+      "venue_name": "San Luis",
       "date": "2026-11-01",
-      "local_team": "Coronado A",
-      "visitor_team": "Orus",
+      "local_team": "San Luis A",
+      "visitor_team": "Centro de Tenis La Paz",
       "local_score": 4,
       "visitor_score": 0,
       "doubles": [
         {
           "pos": "D1",
           "local_players": [
-            "Udon Yepes",
-            "Tomas Montana"
+            "Andres Lares",
+            "Hector Montero"
           ],
           "visitor_players": [
-            "Raul Espinel",
-            "Raul Antonio Espinel"
+            "Guillermo Colmenares",
+            "Orlando Pinto"
           ],
           "sets_local": [
             [
               6,
-              2
+              0
             ],
             [
               6,
@@ -9520,17 +9757,63 @@
         {
           "pos": "D2",
           "local_players": [
-            "Jose Daniel Guilarte",
-            "Ernesto Giannattasio"
+            "Erick Padron",
+            "Francisco Romero"
           ],
           "visitor_players": [
-            "Johan Parra",
-            "Juan Carlos Zabala Leon"
+            "Jesus Rivero",
+            "Antonio Rosamilia"
           ],
           "sets_local": [
             [
               6,
-              1
+              0
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Daniel Muro",
+            "Arturo Guevara"
+          ],
+          "visitor_players": [
+            "Luis Ruiz",
+            "Douglas Baez"
+          ],
+          "sets_local": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Eddy Martinez",
+            "Hugo Barboza"
+          ],
+          "visitor_players": [
+            "Yerson Mujica",
+            "Luis Tortabu"
+          ],
+          "sets_local": [
+            [
+              6,
+              3
             ],
             [
               6,
@@ -9541,28 +9824,114 @@
           "winner_side": "local"
         },
         {
-          "pos": "D3",
+          "pos": "D5",
           "local_players": [
-            "Gustavo Basalo",
-            "Pedro Garcia"
+            "Jesus Genis Gonzalez",
+            "Pietro Gebran"
           ],
           "visitor_players": [
-            "Luis Quintana",
-            "Wolfgang Ledezma"
+            "Newman Mieres",
+            "Ediber Gabriel Vazquez Araujo"
           ],
           "sets_local": [],
           "walkover": false,
           "winner_side": null
+        }
+      ]
+    },
+    {
+      "id": "01a08694-a60d-7313-a555-193a268d3bb7",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 7",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 7",
+      "status": "completed",
+      "venue_name": "Tanaguarena",
+      "date": "2026-11-01",
+      "local_team": "Club Tanaguarena",
+      "visitor_team": "Cumbres A",
+      "local_score": 2,
+      "visitor_score": 2,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Enrique Calzadilla",
+            "Cesar Rodriguez"
+          ],
+          "visitor_players": [
+            "Luis Da Silva",
+            "Victor Garofalo"
+          ],
+          "sets_local": [
+            [
+              4,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Jose Luis Ramirez",
+            "Jose Fernandez"
+          ],
+          "visitor_players": [
+            "Petter Alvarez",
+            "Luis Tagliaferro"
+          ],
+          "sets_local": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Felix Miranda",
+            "Alexis Estevez"
+          ],
+          "visitor_players": [
+            "Enrique Henriquez",
+            "Leonel Garcia"
+          ],
+          "sets_local": [
+            [
+              5,
+              7
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
         },
         {
           "pos": "D4",
           "local_players": [
-            "Wilmer Valera",
-            "Francisco Gonzalez"
+            "Alcides Sardiña",
+            "Alexander Hernandez"
           ],
           "visitor_players": [
-            "Jesus Castro",
-            "Jose Vasquez"
+            "Hector Oliva",
+            "Luis Felipe Cabrera"
           ],
           "sets_local": [
             [
@@ -9571,7 +9940,7 @@
             ],
             [
               6,
-              0
+              1
             ]
           ],
           "walkover": false,
@@ -9580,25 +9949,16 @@
         {
           "pos": "D5",
           "local_players": [
-            "Giovanni Belli",
-            "Daniel López"
+            "Marcos Rojas",
+            "Angelo De Girolamo"
           ],
           "visitor_players": [
-            "Sebastian Urdaneta",
-            "Enmanuel Luis"
+            "Mario Bersani",
+            "Hans Sahmkow"
           ],
-          "sets_local": [
-            [
-              6,
-              0
-            ],
-            [
-              6,
-              0
-            ]
-          ],
+          "sets_local": [],
           "walkover": false,
-          "winner_side": "local"
+          "winner_side": null
         }
       ]
     },
@@ -9866,34 +10226,34 @@
       ]
     },
     {
-      "id": "01a0869f-13b9-717f-907a-6607a4c4d554",
+      "id": "01a08688-9689-73fd-8764-a0078892fd35",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
       "round": "Jornada 7",
       "is_playoff": true,
       "bracket_stage": "Jornada 7",
       "status": "completed",
-      "venue_name": "San Luis",
+      "venue_name": "Coronado",
       "date": "2026-11-01",
-      "local_team": "San Luis A",
-      "visitor_team": "Centro de Tenis La Paz",
+      "local_team": "Coronado A",
+      "visitor_team": "Orus",
       "local_score": 4,
       "visitor_score": 0,
       "doubles": [
         {
           "pos": "D1",
           "local_players": [
-            "Andres Lares",
-            "Hector Montero"
+            "Udon Yepes",
+            "Tomas Montana"
           ],
           "visitor_players": [
-            "Guillermo Colmenares",
-            "Orlando Pinto"
+            "Raul Espinel",
+            "Raul Antonio Espinel"
           ],
           "sets_local": [
             [
               6,
-              0
+              2
             ],
             [
               6,
@@ -9906,386 +10266,17 @@
         {
           "pos": "D2",
           "local_players": [
-            "Erick Padron",
-            "Francisco Romero"
+            "Jose Daniel Guilarte",
+            "Ernesto Giannattasio"
           ],
           "visitor_players": [
-            "Jesus Rivero",
-            "Antonio Rosamilia"
-          ],
-          "sets_local": [
-            [
-              6,
-              0
-            ],
-            [
-              6,
-              2
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Daniel Muro",
-            "Arturo Guevara"
-          ],
-          "visitor_players": [
-            "Luis Ruiz",
-            "Douglas Baez"
-          ],
-          "sets_local": [
-            [
-              6,
-              4
-            ],
-            [
-              6,
-              2
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Eddy Martinez",
-            "Hugo Barboza"
-          ],
-          "visitor_players": [
-            "Yerson Mujica",
-            "Luis Tortabu"
-          ],
-          "sets_local": [
-            [
-              6,
-              3
-            ],
-            [
-              6,
-              3
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Jesus Genis Gonzalez",
-            "Pietro Gebran"
-          ],
-          "visitor_players": [
-            "Newman Mieres",
-            "Ediber Gabriel Vazquez Araujo"
-          ],
-          "sets_local": [],
-          "walkover": false,
-          "winner_side": null
-        }
-      ]
-    },
-    {
-      "id": "01a08694-1dd0-7199-bb34-5aa371a65a92",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 7",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 7",
-      "status": "completed",
-      "venue_name": "Pan de Azucar",
-      "date": "2026-11-01",
-      "local_team": "Pan de Azucar C",
-      "visitor_team": "Dorado Country Club A",
-      "local_score": 3,
-      "visitor_score": 1,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Jose Goncalvez",
-            "Guillermo Haddad"
-          ],
-          "visitor_players": [
-            "Andres Hernandez",
-            "Carlos Grillet"
-          ],
-          "sets_local": [
-            [
-              6,
-              4
-            ],
-            [
-              6,
-              2
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Jose Antonio Zambrano",
-            "wilmer Chacon"
-          ],
-          "visitor_players": [
-            "Eduardo Barbosa",
-            "Carlos Rincon"
-          ],
-          "sets_local": [
-            [
-              6,
-              2
-            ],
-            [
-              6,
-              4
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Miguel La Rosa",
-            "Javier Hernandez"
-          ],
-          "visitor_players": [
-            "Giovanni Sutera",
-            "Andres Rivas"
-          ],
-          "sets_local": [],
-          "walkover": false,
-          "winner_side": null
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Amaru Araujo",
-            "Michael Sosa"
-          ],
-          "visitor_players": [
-            "Anthony Sanchez",
-            "Luis Jr Tortabu"
-          ],
-          "sets_local": [
-            [
-              6,
-              4
-            ],
-            [
-              6,
-              1
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Carlos Azocar",
-            "Duwaldo Merchan"
-          ],
-          "visitor_players": [
-            "Ronald Mesa",
-            "Jose Ribeiro"
-          ],
-          "sets_local": [
-            [
-              5,
-              7
-            ],
-            [
-              4,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        }
-      ]
-    },
-    {
-      "id": "01a08694-a60d-7313-a555-193a268d3bb7",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 7",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 7",
-      "status": "completed",
-      "venue_name": "Tanaguarena",
-      "date": "2026-11-01",
-      "local_team": "Club Tanaguarena",
-      "visitor_team": "Cumbres A",
-      "local_score": 2,
-      "visitor_score": 2,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Enrique Calzadilla",
-            "Cesar Rodriguez"
-          ],
-          "visitor_players": [
-            "Luis Da Silva",
-            "Victor Garofalo"
-          ],
-          "sets_local": [
-            [
-              4,
-              6
-            ],
-            [
-              3,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Jose Luis Ramirez",
-            "Jose Fernandez"
-          ],
-          "visitor_players": [
-            "Petter Alvarez",
-            "Luis Tagliaferro"
+            "Johan Parra",
+            "Juan Carlos Zabala Leon"
           ],
           "sets_local": [
             [
               6,
               1
-            ],
-            [
-              6,
-              0
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Felix Miranda",
-            "Alexis Estevez"
-          ],
-          "visitor_players": [
-            "Enrique Henriquez",
-            "Leonel Garcia"
-          ],
-          "sets_local": [
-            [
-              5,
-              7
-            ],
-            [
-              4,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Alcides Sardiña",
-            "Alexander Hernandez"
-          ],
-          "visitor_players": [
-            "Hector Oliva",
-            "Luis Felipe Cabrera"
-          ],
-          "sets_local": [
-            [
-              6,
-              2
-            ],
-            [
-              6,
-              1
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Marcos Rojas",
-            "Angelo De Girolamo"
-          ],
-          "visitor_players": [
-            "Mario Bersani",
-            "Hans Sahmkow"
-          ],
-          "sets_local": [],
-          "walkover": false,
-          "winner_side": null
-        }
-      ]
-    },
-    {
-      "id": "01a08687-a089-72fe-8ec8-9b808dd85489",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 6",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 6",
-      "status": "completed",
-      "venue_name": "San Luis",
-      "date": "2026-10-25",
-      "local_team": "Banana Splits",
-      "visitor_team": "Orus",
-      "local_score": 5,
-      "visitor_score": 0,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Raul Soules",
-            "Alejandro Chumaceiro"
-          ],
-          "visitor_players": [
-            "Juan Carlos Zabala Leon",
-            "Raul Espinel"
-          ],
-          "sets_local": [
-            [
-              6,
-              0
-            ],
-            [
-              6,
-              1
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Guillermo Delfino",
-            "Juan C Montenegro"
-          ],
-          "visitor_players": [
-            "Enmanuel Luis",
-            "Sebastian Urdaneta"
-          ],
-          "sets_local": [
-            [
-              6,
-              0
             ],
             [
               6,
@@ -10298,67 +10289,58 @@
         {
           "pos": "D3",
           "local_players": [
-            "Alfredo Vetancourt",
-            "Gustavo Rubio"
+            "Gustavo Basalo",
+            "Pedro Garcia"
           ],
           "visitor_players": [
-            "Jose Vasquez",
-            "Robert Guillen"
-          ],
-          "sets_local": [
-            [
-              6,
-              2
-            ],
-            [
-              6,
-              3
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "German Parra",
-            "Camilo Iribarren"
-          ],
-          "visitor_players": [
-            "Daniel Lokpez",
-            "Luis Quintana"
-          ],
-          "sets_local": [
-            [
-              6,
-              0
-            ],
-            [
-              6,
-              2
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Juan Ignacio Terrero",
-            "Gonzalo Machado"
-          ],
-          "visitor_players": [
-            "Douglas Vasquez",
+            "Luis Quintana",
             "Wolfgang Ledezma"
           ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Wilmer Valera",
+            "Francisco Gonzalez"
+          ],
+          "visitor_players": [
+            "Jesus Castro",
+            "Jose Vasquez"
+          ],
           "sets_local": [
             [
               6,
-              1
+              2
             ],
             [
-              7,
-              6
+              6,
+              0
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Giovanni Belli",
+            "Daniel López"
+          ],
+          "visitor_players": [
+            "Sebastian Urdaneta",
+            "Enmanuel Luis"
+          ],
+          "sets_local": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
             ]
           ],
           "walkover": false,
@@ -10499,133 +10481,6 @@
       ]
     },
     {
-      "id": "01a0869d-c80b-73ca-a38c-b29b72513e02",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 6",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 6",
-      "status": "completed",
-      "venue_name": "Centro De Tenis La Paz",
-      "date": "2026-10-25",
-      "local_team": "Centro de Tenis La Paz",
-      "visitor_team": "Pan de Azucar A",
-      "local_score": 0,
-      "visitor_score": 4,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Newman Mieres",
-            "Ediber Gabriel Vazquez Araujo"
-          ],
-          "visitor_players": [
-            "Jose Mujica",
-            "Juan Delgado"
-          ],
-          "sets_local": [
-            [
-              2,
-              6
-            ],
-            [
-              2,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Jesus Rivero",
-            "Douglas Baez"
-          ],
-          "visitor_players": [
-            "Jean Herrera",
-            "Alejandro Davis"
-          ],
-          "sets_local": [
-            [
-              2,
-              6
-            ],
-            [
-              0,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Antonio Rosamilia",
-            "Luis Tortabu"
-          ],
-          "visitor_players": [
-            "Arnaldo Fortino",
-            "Derwuin Coello"
-          ],
-          "sets_local": [
-            [
-              6,
-              4
-            ],
-            [
-              3,
-              6
-            ],
-            [
-              4,
-              10
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Nico Urrea",
-            "Yerson Mujica"
-          ],
-          "visitor_players": [
-            "Andres Acevedo",
-            "Gabriel Acevedo"
-          ],
-          "sets_local": [
-            [
-              3,
-              6
-            ],
-            [
-              1,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Por definir",
-            "Por definir"
-          ],
-          "visitor_players": [
-            "Raul Sanchez",
-            "Marcus Mendez"
-          ],
-          "sets_local": [],
-          "walkover": false,
-          "winner_side": null
-        }
-      ]
-    },
-    {
       "id": "01a0869d-8096-72be-a7e3-614d137bbea1",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
@@ -10754,6 +10609,265 @@
             [
               6,
               0
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        }
+      ]
+    },
+    {
+      "id": "01a0869d-c80b-73ca-a38c-b29b72513e02",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 6",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 6",
+      "status": "completed",
+      "venue_name": "Centro De Tenis La Paz",
+      "date": "2026-10-25",
+      "local_team": "Centro de Tenis La Paz",
+      "visitor_team": "Pan de Azucar A",
+      "local_score": 0,
+      "visitor_score": 4,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Newman Mieres",
+            "Ediber Gabriel Vazquez Araujo"
+          ],
+          "visitor_players": [
+            "Jose Mujica",
+            "Juan Delgado"
+          ],
+          "sets_local": [
+            [
+              2,
+              6
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Jesus Rivero",
+            "Douglas Baez"
+          ],
+          "visitor_players": [
+            "Jean Herrera",
+            "Alejandro Davis"
+          ],
+          "sets_local": [
+            [
+              2,
+              6
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Antonio Rosamilia",
+            "Luis Tortabu"
+          ],
+          "visitor_players": [
+            "Arnaldo Fortino",
+            "Derwuin Coello"
+          ],
+          "sets_local": [
+            [
+              6,
+              4
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              10
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Nico Urrea",
+            "Yerson Mujica"
+          ],
+          "visitor_players": [
+            "Andres Acevedo",
+            "Gabriel Acevedo"
+          ],
+          "sets_local": [
+            [
+              3,
+              6
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Por definir",
+            "Por definir"
+          ],
+          "visitor_players": [
+            "Raul Sanchez",
+            "Marcus Mendez"
+          ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
+        }
+      ]
+    },
+    {
+      "id": "01a08687-a089-72fe-8ec8-9b808dd85489",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 6",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 6",
+      "status": "completed",
+      "venue_name": "San Luis",
+      "date": "2026-10-25",
+      "local_team": "Banana Splits",
+      "visitor_team": "Orus",
+      "local_score": 5,
+      "visitor_score": 0,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Raul Soules",
+            "Alejandro Chumaceiro"
+          ],
+          "visitor_players": [
+            "Juan Carlos Zabala Leon",
+            "Raul Espinel"
+          ],
+          "sets_local": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Guillermo Delfino",
+            "Juan C Montenegro"
+          ],
+          "visitor_players": [
+            "Enmanuel Luis",
+            "Sebastian Urdaneta"
+          ],
+          "sets_local": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Alfredo Vetancourt",
+            "Gustavo Rubio"
+          ],
+          "visitor_players": [
+            "Jose Vasquez",
+            "Robert Guillen"
+          ],
+          "sets_local": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "German Parra",
+            "Camilo Iribarren"
+          ],
+          "visitor_players": [
+            "Daniel Lokpez",
+            "Luis Quintana"
+          ],
+          "sets_local": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Juan Ignacio Terrero",
+            "Gonzalo Machado"
+          ],
+          "visitor_players": [
+            "Douglas Vasquez",
+            "Wolfgang Ledezma"
+          ],
+          "sets_local": [
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              6
             ]
           ],
           "walkover": false,
@@ -11174,129 +11288,6 @@
       ]
     },
     {
-      "id": "01a08693-6c4d-71b8-b899-4001f0f67b7b",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 6",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 6",
-      "status": "completed",
-      "venue_name": "Pan de Azucar",
-      "date": "2026-10-25",
-      "local_team": "Pan de Azucar C",
-      "visitor_team": "Cumbres A",
-      "local_score": 4,
-      "visitor_score": 0,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Jose Goncalvez",
-            "Guillermo Haddad"
-          ],
-          "visitor_players": [
-            "Victor Garofalo",
-            "Luis Da Silva"
-          ],
-          "sets_local": [
-            [
-              7,
-              5
-            ],
-            [
-              6,
-              3
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Pablo Tovar",
-            "Duwaldo Merchan"
-          ],
-          "visitor_players": [
-            "Leonel Garcia",
-            "Luis Tagliaferro"
-          ],
-          "sets_local": [
-            [
-              6,
-              0
-            ],
-            [
-              6,
-              2
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Luis Caraballo",
-            "Grenluis Calderon"
-          ],
-          "visitor_players": [
-            "Enrique Henriquez",
-            "Mario Bersani"
-          ],
-          "sets_local": [
-            [
-              6,
-              0
-            ],
-            [
-              6,
-              4
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Amaru Araujo",
-            "Michael Sosa"
-          ],
-          "visitor_players": [
-            "Hector Oliva",
-            "Luis Felipe Cabrera"
-          ],
-          "sets_local": [
-            [
-              6,
-              0
-            ],
-            [
-              6,
-              4
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Carlos Azocar",
-            "Sebastian Vera"
-          ],
-          "visitor_players": [
-            "Hans Sahmkow",
-            "Petter Alvarez"
-          ],
-          "sets_local": [],
-          "walkover": false,
-          "winner_side": null
-        }
-      ]
-    },
-    {
       "id": "01a08692-d0bc-7358-926c-d35c9bbe27ba",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
@@ -11425,6 +11416,273 @@
             [
               1,
               6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        }
+      ]
+    },
+    {
+      "id": "01a08693-6c4d-71b8-b899-4001f0f67b7b",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 6",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 6",
+      "status": "completed",
+      "venue_name": "Pan de Azucar",
+      "date": "2026-10-25",
+      "local_team": "Pan de Azucar C",
+      "visitor_team": "Cumbres A",
+      "local_score": 4,
+      "visitor_score": 0,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Jose Goncalvez",
+            "Guillermo Haddad"
+          ],
+          "visitor_players": [
+            "Victor Garofalo",
+            "Luis Da Silva"
+          ],
+          "sets_local": [
+            [
+              7,
+              5
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Pablo Tovar",
+            "Duwaldo Merchan"
+          ],
+          "visitor_players": [
+            "Leonel Garcia",
+            "Luis Tagliaferro"
+          ],
+          "sets_local": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Luis Caraballo",
+            "Grenluis Calderon"
+          ],
+          "visitor_players": [
+            "Enrique Henriquez",
+            "Mario Bersani"
+          ],
+          "sets_local": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Amaru Araujo",
+            "Michael Sosa"
+          ],
+          "visitor_players": [
+            "Hector Oliva",
+            "Luis Felipe Cabrera"
+          ],
+          "sets_local": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Carlos Azocar",
+            "Sebastian Vera"
+          ],
+          "visitor_players": [
+            "Hans Sahmkow",
+            "Petter Alvarez"
+          ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
+        }
+      ]
+    },
+    {
+      "id": "01a0869c-7d9a-701c-861c-79d3e30d8c1f",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 5",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 5",
+      "status": "completed",
+      "venue_name": "Centro De Tenis La Paz",
+      "date": "2026-10-18",
+      "local_team": "Centro de Tenis La Paz",
+      "visitor_team": "Dorado Country Club B",
+      "local_score": 1,
+      "visitor_score": 4,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Newman Mieres",
+            "Ediber Gabriel Vazquez Araujo"
+          ],
+          "visitor_players": [
+            "William Ramón Tellez",
+            "Jesus Aristimuño"
+          ],
+          "sets_local": [
+            [
+              2,
+              6
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Jesus Rivero",
+            "Antonio Rosamilia"
+          ],
+          "visitor_players": [
+            "Hugo Novelli",
+            "Victor Salas"
+          ],
+          "sets_local": [
+            [
+              6,
+              2
+            ],
+            [
+              5,
+              7
+            ],
+            [
+              11,
+              13
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Guillermo Colmenares",
+            "Luis Ruiz"
+          ],
+          "visitor_players": [
+            "Ernesto Marques",
+            "Camilo Torres"
+          ],
+          "sets_local": [
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              10,
+              8
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Luis Tortabu",
+            "Douglas Baez"
+          ],
+          "visitor_players": [
+            "Henry Perez",
+            "Edgar Suarez"
+          ],
+          "sets_local": [
+            [
+              4,
+              6
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Nico Urrea",
+            "Yerson Mujica"
+          ],
+          "visitor_players": [
+            "Luis Boada",
+            "Luis Carlos Mejias"
+          ],
+          "sets_local": [
+            [
+              2,
+              6
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              3,
+              10
             ]
           ],
           "walkover": false,
@@ -11701,52 +11959,29 @@
       ]
     },
     {
-      "id": "01a0869c-7d9a-701c-861c-79d3e30d8c1f",
+      "id": "01a08685-d8de-7350-ae03-9d31bb0b2b18",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
       "round": "Jornada 5",
       "is_playoff": true,
       "bracket_stage": "Jornada 5",
       "status": "completed",
-      "venue_name": "Centro De Tenis La Paz",
+      "venue_name": "Mampote",
       "date": "2026-10-18",
-      "local_team": "Centro de Tenis La Paz",
-      "visitor_team": "Dorado Country Club B",
-      "local_score": 1,
-      "visitor_score": 4,
+      "local_team": "Mampote",
+      "visitor_team": "Banana Splits",
+      "local_score": 4,
+      "visitor_score": 1,
       "doubles": [
         {
           "pos": "D1",
           "local_players": [
-            "Newman Mieres",
-            "Ediber Gabriel Vazquez Araujo"
+            "Gerardo Labrador",
+            "Gerardo Villarroel"
           ],
           "visitor_players": [
-            "William Ramón Tellez",
-            "Jesus Aristimuño"
-          ],
-          "sets_local": [
-            [
-              2,
-              6
-            ],
-            [
-              5,
-              7
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Jesus Rivero",
-            "Antonio Rosamilia"
-          ],
-          "visitor_players": [
-            "Hugo Novelli",
-            "Victor Salas"
+            "Camilo Iribarren",
+            "Alejandro Chumaceiro"
           ],
           "sets_local": [
             [
@@ -11758,35 +11993,58 @@
               7
             ],
             [
-              11,
-              13
+              10,
+              7
             ]
           ],
           "walkover": false,
-          "winner_side": "visitor"
+          "winner_side": "local"
         },
         {
-          "pos": "D3",
+          "pos": "D2",
           "local_players": [
-            "Guillermo Colmenares",
-            "Luis Ruiz"
+            "Anecto Paredes",
+            "Cesar Diaz"
           ],
           "visitor_players": [
-            "Ernesto Marques",
-            "Camilo Torres"
+            "Gustavo Rubio",
+            "Julio Molina"
           ],
           "sets_local": [
-            [
-              4,
-              6
-            ],
             [
               6,
               3
             ],
             [
+              6,
+              3
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Nestor Blanco",
+            "Edicson Becerra"
+          ],
+          "visitor_players": [
+            "Juan Ignacio Terrero",
+            "Alfredo Vetancourt"
+          ],
+          "sets_local": [
+            [
+              6,
+              4
+            ],
+            [
+              3,
+              6
+            ],
+            [
               10,
-              8
+              2
             ]
           ],
           "walkover": false,
@@ -11795,35 +12053,35 @@
         {
           "pos": "D4",
           "local_players": [
-            "Luis Tortabu",
-            "Douglas Baez"
+            "Ivan Rondon",
+            "Fernando Plaza"
           ],
           "visitor_players": [
-            "Henry Perez",
-            "Edgar Suarez"
+            "Gonzalo Vegas",
+            "Gonzalo Machado"
           ],
           "sets_local": [
             [
-              4,
-              6
+              6,
+              4
             ],
             [
-              1,
-              6
+              6,
+              2
             ]
           ],
           "walkover": false,
-          "winner_side": "visitor"
+          "winner_side": "local"
         },
         {
           "pos": "D5",
           "local_players": [
-            "Nico Urrea",
-            "Yerson Mujica"
+            "Luis Carvallo",
+            "Freddy Gonzalez"
           ],
           "visitor_players": [
-            "Luis Boada",
-            "Luis Carlos Mejias"
+            "Juan C Montenegro",
+            "Ibrahim Garcia"
           ],
           "sets_local": [
             [
@@ -11831,12 +12089,8 @@
               6
             ],
             [
-              6,
-              1
-            ],
-            [
-              3,
-              10
+              1,
+              6
             ]
           ],
           "walkover": false,
@@ -12116,29 +12370,29 @@
       ]
     },
     {
-      "id": "01a08685-d8de-7350-ae03-9d31bb0b2b18",
+      "id": "01a0869c-2a4b-709b-ada3-1e827e5c575e",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
       "round": "Jornada 5",
       "is_playoff": true,
       "bracket_stage": "Jornada 5",
       "status": "completed",
-      "venue_name": "Mampote",
+      "venue_name": "Coronado",
       "date": "2026-10-18",
-      "local_team": "Mampote",
-      "visitor_team": "Banana Splits",
-      "local_score": 4,
-      "visitor_score": 1,
+      "local_team": "Coronado B",
+      "visitor_team": "Ceti",
+      "local_score": 0,
+      "visitor_score": 3,
       "doubles": [
         {
           "pos": "D1",
           "local_players": [
-            "Gerardo Labrador",
-            "Gerardo Villarroel"
+            "Carlos Montero",
+            "Jose Capuano"
           ],
           "visitor_players": [
-            "Camilo Iribarren",
-            "Alejandro Chumaceiro"
+            "Nerio Plazola",
+            "Haiguang Ren"
           ],
           "sets_local": [
             [
@@ -12146,99 +12400,26 @@
               2
             ],
             [
-              5,
-              7
+              4,
+              6
             ],
             [
-              10,
-              7
+              6,
+              10
             ]
           ],
           "walkover": false,
-          "winner_side": "local"
+          "winner_side": "visitor"
         },
         {
           "pos": "D2",
           "local_players": [
-            "Anecto Paredes",
-            "Cesar Diaz"
+            "William Ruiz",
+            "Gonzalo Escobar"
           ],
           "visitor_players": [
-            "Gustavo Rubio",
-            "Julio Molina"
-          ],
-          "sets_local": [
-            [
-              6,
-              3
-            ],
-            [
-              6,
-              3
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Nestor Blanco",
-            "Edicson Becerra"
-          ],
-          "visitor_players": [
-            "Juan Ignacio Terrero",
-            "Alfredo Vetancourt"
-          ],
-          "sets_local": [
-            [
-              6,
-              4
-            ],
-            [
-              3,
-              6
-            ],
-            [
-              10,
-              2
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Ivan Rondon",
-            "Fernando Plaza"
-          ],
-          "visitor_players": [
-            "Gonzalo Vegas",
-            "Gonzalo Machado"
-          ],
-          "sets_local": [
-            [
-              6,
-              4
-            ],
-            [
-              6,
-              2
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Luis Carvallo",
-            "Freddy Gonzalez"
-          ],
-          "visitor_players": [
-            "Juan C Montenegro",
-            "Ibrahim Garcia"
+            "Gerardo Ortega",
+            "Anders Corujo"
           ],
           "sets_local": [
             [
@@ -12246,12 +12427,63 @@
               6
             ],
             [
-              1,
+              5,
+              7
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Por definir",
+            "Por definir"
+          ],
+          "visitor_players": [
+            "Por definir",
+            "Por definir"
+          ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Alfonso Vasquez",
+            "Carlos Hernandez"
+          ],
+          "visitor_players": [
+            "Victor Nadal",
+            "Luis Estupiñan"
+          ],
+          "sets_local": [
+            [
+              2,
+              6
+            ],
+            [
+              2,
               6
             ]
           ],
           "walkover": false,
           "winner_side": "visitor"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Carlos Natera",
+            "Kheder Ali"
+          ],
+          "visitor_players": [
+            "Fernando Ruisanchez",
+            "Ricardo Ramirez"
+          ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
         }
       ]
     },
@@ -12524,124 +12756,6 @@
           ],
           "walkover": false,
           "winner_side": "local"
-        }
-      ]
-    },
-    {
-      "id": "01a0869c-2a4b-709b-ada3-1e827e5c575e",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 5",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 5",
-      "status": "completed",
-      "venue_name": "Coronado",
-      "date": "2026-10-18",
-      "local_team": "Coronado B",
-      "visitor_team": "Ceti",
-      "local_score": 0,
-      "visitor_score": 3,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Carlos Montero",
-            "Jose Capuano"
-          ],
-          "visitor_players": [
-            "Nerio Plazola",
-            "Haiguang Ren"
-          ],
-          "sets_local": [
-            [
-              6,
-              2
-            ],
-            [
-              4,
-              6
-            ],
-            [
-              6,
-              10
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "William Ruiz",
-            "Gonzalo Escobar"
-          ],
-          "visitor_players": [
-            "Gerardo Ortega",
-            "Anders Corujo"
-          ],
-          "sets_local": [
-            [
-              2,
-              6
-            ],
-            [
-              5,
-              7
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Por definir",
-            "Por definir"
-          ],
-          "visitor_players": [
-            "Por definir",
-            "Por definir"
-          ],
-          "sets_local": [],
-          "walkover": false,
-          "winner_side": null
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Alfonso Vasquez",
-            "Carlos Hernandez"
-          ],
-          "visitor_players": [
-            "Victor Nadal",
-            "Luis Estupiñan"
-          ],
-          "sets_local": [
-            [
-              2,
-              6
-            ],
-            [
-              2,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Carlos Natera",
-            "Kheder Ali"
-          ],
-          "visitor_players": [
-            "Fernando Ruisanchez",
-            "Ricardo Ramirez"
-          ],
-          "sets_local": [],
-          "walkover": false,
-          "winner_side": null
         }
       ]
     },
@@ -13457,6 +13571,265 @@
       ]
     },
     {
+      "id": "01a08690-612e-715d-96a1-7db8559238bc",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 4",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 4",
+      "status": "completed",
+      "venue_name": "Tanaguarena",
+      "date": "2026-10-04",
+      "local_team": "Club Tanaguarena",
+      "visitor_team": "Pan de Azucar C",
+      "local_score": 2,
+      "visitor_score": 3,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Franco Esposito",
+            "Alexis Estevez"
+          ],
+          "visitor_players": [
+            "Duwaldo Merchan",
+            "Carlos Azocar"
+          ],
+          "sets_local": [
+            [
+              1,
+              6
+            ],
+            [
+              0,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Jose Fernandez",
+            "Alexander Hernandez"
+          ],
+          "visitor_players": [
+            "Pablo Tovar",
+            "Jose Antonio Zambrano"
+          ],
+          "sets_local": [
+            [
+              7,
+              6
+            ],
+            [
+              7,
+              5
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Jose Francisco del Castillo",
+            "Felix Miranda"
+          ],
+          "visitor_players": [
+            "Grenluis Calderon",
+            "Leonardo Rangel"
+          ],
+          "sets_local": [
+            [
+              6,
+              4
+            ],
+            [
+              7,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Marcos Rojas",
+            "Angelo De Girolamo"
+          ],
+          "visitor_players": [
+            "Cesar Brito",
+            "Guillermo Haddad"
+          ],
+          "sets_local": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Jose Luis Ramirez",
+            "Cesar Rodriguez"
+          ],
+          "visitor_players": [
+            "Michael Sosa",
+            "Miguel La Rosa"
+          ],
+          "sets_local": [
+            [
+              1,
+              6
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        }
+      ]
+    },
+    {
+      "id": "01a0868f-75b5-70db-a8ed-e7fa3c10dd5f",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 4",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 4",
+      "status": "completed",
+      "venue_name": "El Laguito",
+      "date": "2026-10-04",
+      "local_team": "Andrew Tennis A",
+      "visitor_team": "Monteclaro",
+      "local_score": 3,
+      "visitor_score": 1,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Marco Parra",
+            "Ruben Gonzalez"
+          ],
+          "visitor_players": [
+            "Ruben Rojas",
+            "Joao Figueira"
+          ],
+          "sets_local": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Angel Tarazona",
+            "Pedro Garcia"
+          ],
+          "visitor_players": [
+            "Jesús Lossada",
+            "Victor Masso"
+          ],
+          "sets_local": [
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              10,
+              5
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Isaac Gonzalez",
+            "Oscar Suinaga"
+          ],
+          "visitor_players": [
+            "Alfonso Pinate",
+            "Angel San Juan"
+          ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Paul Leiva",
+            "Fernando Alvarez"
+          ],
+          "visitor_players": [
+            "Gabriel Pachon",
+            "Anderson Partidas"
+          ],
+          "sets_local": [
+            [
+              7,
+              6
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Efrain Cerrada",
+            "Dino Digeovachino"
+          ],
+          "visitor_players": [
+            "Arturo Ornes",
+            "Donaldo Arenas"
+          ],
+          "sets_local": [
+            [
+              6,
+              7
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        }
+      ]
+    },
+    {
       "id": "01a08684-09f0-72df-a2d5-1cdd12455539",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
@@ -13593,265 +13966,6 @@
       ]
     },
     {
-      "id": "01a0868f-75b5-70db-a8ed-e7fa3c10dd5f",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 4",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 4",
-      "status": "completed",
-      "venue_name": "El Laguito",
-      "date": "2026-10-04",
-      "local_team": "Andrew Tennis A",
-      "visitor_team": "Monteclaro",
-      "local_score": 3,
-      "visitor_score": 1,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Marco Parra",
-            "Ruben Gonzalez"
-          ],
-          "visitor_players": [
-            "Ruben Rojas",
-            "Joao Figueira"
-          ],
-          "sets_local": [
-            [
-              6,
-              4
-            ],
-            [
-              6,
-              3
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Angel Tarazona",
-            "Pedro Garcia"
-          ],
-          "visitor_players": [
-            "Jesús Lossada",
-            "Victor Masso"
-          ],
-          "sets_local": [
-            [
-              4,
-              6
-            ],
-            [
-              6,
-              4
-            ],
-            [
-              10,
-              5
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Isaac Gonzalez",
-            "Oscar Suinaga"
-          ],
-          "visitor_players": [
-            "Alfonso Pinate",
-            "Angel San Juan"
-          ],
-          "sets_local": [],
-          "walkover": false,
-          "winner_side": null
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Paul Leiva",
-            "Fernando Alvarez"
-          ],
-          "visitor_players": [
-            "Gabriel Pachon",
-            "Anderson Partidas"
-          ],
-          "sets_local": [
-            [
-              7,
-              6
-            ],
-            [
-              6,
-              3
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Efrain Cerrada",
-            "Dino Digeovachino"
-          ],
-          "visitor_players": [
-            "Arturo Ornes",
-            "Donaldo Arenas"
-          ],
-          "sets_local": [
-            [
-              6,
-              7
-            ],
-            [
-              3,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        }
-      ]
-    },
-    {
-      "id": "01a08690-612e-715d-96a1-7db8559238bc",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 4",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 4",
-      "status": "completed",
-      "venue_name": "Tanaguarena",
-      "date": "2026-10-04",
-      "local_team": "Club Tanaguarena",
-      "visitor_team": "Pan de Azucar C",
-      "local_score": 2,
-      "visitor_score": 3,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Franco Esposito",
-            "Alexis Estevez"
-          ],
-          "visitor_players": [
-            "Duwaldo Merchan",
-            "Carlos Azocar"
-          ],
-          "sets_local": [
-            [
-              1,
-              6
-            ],
-            [
-              0,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Jose Fernandez",
-            "Alexander Hernandez"
-          ],
-          "visitor_players": [
-            "Pablo Tovar",
-            "Jose Antonio Zambrano"
-          ],
-          "sets_local": [
-            [
-              7,
-              6
-            ],
-            [
-              7,
-              5
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Jose Francisco del Castillo",
-            "Felix Miranda"
-          ],
-          "visitor_players": [
-            "Grenluis Calderon",
-            "Leonardo Rangel"
-          ],
-          "sets_local": [
-            [
-              6,
-              4
-            ],
-            [
-              7,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Marcos Rojas",
-            "Angelo De Girolamo"
-          ],
-          "visitor_players": [
-            "Cesar Brito",
-            "Guillermo Haddad"
-          ],
-          "sets_local": [
-            [
-              6,
-              7
-            ],
-            [
-              6,
-              7
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Jose Luis Ramirez",
-            "Cesar Rodriguez"
-          ],
-          "visitor_players": [
-            "Michael Sosa",
-            "Miguel La Rosa"
-          ],
-          "sets_local": [
-            [
-              1,
-              6
-            ],
-            [
-              1,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        }
-      ]
-    },
-    {
       "id": "01a08697-f81d-73f4-9ee6-ca7f03179fa9",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
@@ -13971,138 +14085,6 @@
           ],
           "walkover": false,
           "winner_side": "visitor"
-        }
-      ]
-    },
-    {
-      "id": "01a08698-4e3a-730d-9906-9d551a9cfcd0",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 3",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 3",
-      "status": "completed",
-      "venue_name": "Federacion",
-      "date": "2026-09-27",
-      "local_team": "Ceti",
-      "visitor_team": "Centro de Tenis La Paz",
-      "local_score": 5,
-      "visitor_score": 0,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Fernando Ruisanchez",
-            "Gabriel Peñaloza"
-          ],
-          "visitor_players": [
-            "Orlando Pinto",
-            "Guillermo Colmenares"
-          ],
-          "sets_local": [
-            [
-              6,
-              0
-            ],
-            [
-              6,
-              0
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Felix Golindano",
-            "Federico Briceno"
-          ],
-          "visitor_players": [
-            "Luis Tortabu",
-            "Douglas Baez"
-          ],
-          "sets_local": [
-            [
-              6,
-              0
-            ],
-            [
-              6,
-              3
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Luis Yepez",
-            "Manuel Gomez"
-          ],
-          "visitor_players": [
-            "Jesus Rivero",
-            "Luis Ruiz"
-          ],
-          "sets_local": [
-            [
-              6,
-              1
-            ],
-            [
-              6,
-              2
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Anders Corujo",
-            "Luis Estupiñan"
-          ],
-          "visitor_players": [
-            "Newman Mieres",
-            "Ediber Gabriel Vazquez Araujo"
-          ],
-          "sets_local": [
-            [
-              6,
-              1
-            ],
-            [
-              6,
-              0
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Ricardo Ramirez",
-            "Victor Nadal"
-          ],
-          "visitor_players": [
-            "Nico Urrea",
-            "Yerson Mujica"
-          ],
-          "sets_local": [
-            [
-              6,
-              4
-            ],
-            [
-              6,
-              0
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
         }
       ]
     },
@@ -14227,6 +14209,138 @@
             [
               7,
               5
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        }
+      ]
+    },
+    {
+      "id": "01a08698-4e3a-730d-9906-9d551a9cfcd0",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 3",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 3",
+      "status": "completed",
+      "venue_name": "Federacion",
+      "date": "2026-09-27",
+      "local_team": "Ceti",
+      "visitor_team": "Centro de Tenis La Paz",
+      "local_score": 5,
+      "visitor_score": 0,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Fernando Ruisanchez",
+            "Gabriel Peñaloza"
+          ],
+          "visitor_players": [
+            "Orlando Pinto",
+            "Guillermo Colmenares"
+          ],
+          "sets_local": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Felix Golindano",
+            "Federico Briceno"
+          ],
+          "visitor_players": [
+            "Luis Tortabu",
+            "Douglas Baez"
+          ],
+          "sets_local": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Luis Yepez",
+            "Manuel Gomez"
+          ],
+          "visitor_players": [
+            "Jesus Rivero",
+            "Luis Ruiz"
+          ],
+          "sets_local": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Anders Corujo",
+            "Luis Estupiñan"
+          ],
+          "visitor_players": [
+            "Newman Mieres",
+            "Ediber Gabriel Vazquez Araujo"
+          ],
+          "sets_local": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Ricardo Ramirez",
+            "Victor Nadal"
+          ],
+          "visitor_players": [
+            "Nico Urrea",
+            "Yerson Mujica"
+          ],
+          "sets_local": [
+            [
+              6,
+              4
             ],
             [
               6,
@@ -14511,146 +14625,6 @@
       ]
     },
     {
-      "id": "01a0868e-8447-7239-8443-9e7a99196da7",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 3",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 3",
-      "status": "completed",
-      "venue_name": "Cumbres",
-      "date": "2026-09-27",
-      "local_team": "Cumbres A",
-      "visitor_team": "Dorado Country Club A",
-      "local_score": 0,
-      "visitor_score": 5,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Veiker Herrera",
-            "Leonel Garcia"
-          ],
-          "visitor_players": [
-            "Carlos Rincon",
-            "Antonio Maiorano"
-          ],
-          "sets_local": [
-            [
-              3,
-              6
-            ],
-            [
-              7,
-              6
-            ],
-            [
-              5,
-              10
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Mario Bersani",
-            "Luis Felipe Cabrera"
-          ],
-          "visitor_players": [
-            "Anthony Sanchez",
-            "Luis Jr Tortabu"
-          ],
-          "sets_local": [
-            [
-              2,
-              6
-            ],
-            [
-              3,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Eduardo Baquero",
-            "Victor Garofalo"
-          ],
-          "visitor_players": [
-            "Eduardo Barbosa",
-            "Giovanni Sutera"
-          ],
-          "sets_local": [
-            [
-              5,
-              7
-            ],
-            [
-              7,
-              5
-            ],
-            [
-              9,
-              11
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Enrique Henriquez",
-            "Hans Sahmkow"
-          ],
-          "visitor_players": [
-            "Eliezer Martinez",
-            "Jose Ribeiro"
-          ],
-          "sets_local": [
-            [
-              1,
-              6
-            ],
-            [
-              3,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Petter Alvarez",
-            "Hector Oliva"
-          ],
-          "visitor_players": [
-            "Carlos Grillet",
-            "Ronald Mesa"
-          ],
-          "sets_local": [
-            [
-              2,
-              6
-            ],
-            [
-              1,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        }
-      ]
-    },
-    {
       "id": "01a08682-9ade-721c-9f1a-10f0af2390a8",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
@@ -14783,138 +14757,6 @@
             [
               6,
               3
-            ],
-            [
-              6,
-              2
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        }
-      ]
-    },
-    {
-      "id": "01a08698-92cb-72cd-b13a-1c773951acf1",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 3",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 3",
-      "status": "completed",
-      "venue_name": "San Luis",
-      "date": "2026-09-27",
-      "local_team": "San Luis A",
-      "visitor_team": "Dorado Country Club B",
-      "local_score": 5,
-      "visitor_score": 0,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Pietro Gebran",
-            "Jesus Genis Gonzalez"
-          ],
-          "visitor_players": [
-            "William Ramón Tellez",
-            "Henry Perez"
-          ],
-          "sets_local": [
-            [
-              6,
-              2
-            ],
-            [
-              6,
-              2
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Daniel Muro",
-            "Eddy Martinez"
-          ],
-          "visitor_players": [
-            "Hugo Novelli",
-            "Victor Salas"
-          ],
-          "sets_local": [
-            [
-              6,
-              1
-            ],
-            [
-              6,
-              1
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Hector Montero",
-            "Edgar Sanchez"
-          ],
-          "visitor_players": [
-            "Jose Araujo",
-            "Ernesto Marques"
-          ],
-          "sets_local": [
-            [
-              6,
-              0
-            ],
-            [
-              6,
-              0
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Arturo Guevara",
-            "Juan Francisco Perez"
-          ],
-          "visitor_players": [
-            "Luis Carlos Mejias",
-            "Luis Boada"
-          ],
-          "sets_local": [
-            [
-              7,
-              6
-            ],
-            [
-              7,
-              5
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Andres Lares",
-            "Hugo Barboza"
-          ],
-          "visitor_players": [
-            "Jesus Aristimuño",
-            "Edgar Suarez"
-          ],
-          "sets_local": [
-            [
-              6,
-              4
             ],
             [
               6,
@@ -15063,6 +14905,278 @@
           ],
           "walkover": false,
           "winner_side": "visitor"
+        }
+      ]
+    },
+    {
+      "id": "01a0868e-8447-7239-8443-9e7a99196da7",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 3",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 3",
+      "status": "completed",
+      "venue_name": "Cumbres",
+      "date": "2026-09-27",
+      "local_team": "Cumbres A",
+      "visitor_team": "Dorado Country Club A",
+      "local_score": 0,
+      "visitor_score": 5,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Veiker Herrera",
+            "Leonel Garcia"
+          ],
+          "visitor_players": [
+            "Carlos Rincon",
+            "Antonio Maiorano"
+          ],
+          "sets_local": [
+            [
+              3,
+              6
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              5,
+              10
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Mario Bersani",
+            "Luis Felipe Cabrera"
+          ],
+          "visitor_players": [
+            "Anthony Sanchez",
+            "Luis Jr Tortabu"
+          ],
+          "sets_local": [
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Eduardo Baquero",
+            "Victor Garofalo"
+          ],
+          "visitor_players": [
+            "Eduardo Barbosa",
+            "Giovanni Sutera"
+          ],
+          "sets_local": [
+            [
+              5,
+              7
+            ],
+            [
+              7,
+              5
+            ],
+            [
+              9,
+              11
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Enrique Henriquez",
+            "Hans Sahmkow"
+          ],
+          "visitor_players": [
+            "Eliezer Martinez",
+            "Jose Ribeiro"
+          ],
+          "sets_local": [
+            [
+              1,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Petter Alvarez",
+            "Hector Oliva"
+          ],
+          "visitor_players": [
+            "Carlos Grillet",
+            "Ronald Mesa"
+          ],
+          "sets_local": [
+            [
+              2,
+              6
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        }
+      ]
+    },
+    {
+      "id": "01a08698-92cb-72cd-b13a-1c773951acf1",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 3",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 3",
+      "status": "completed",
+      "venue_name": "San Luis",
+      "date": "2026-09-27",
+      "local_team": "San Luis A",
+      "visitor_team": "Dorado Country Club B",
+      "local_score": 5,
+      "visitor_score": 0,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Pietro Gebran",
+            "Jesus Genis Gonzalez"
+          ],
+          "visitor_players": [
+            "William Ramón Tellez",
+            "Henry Perez"
+          ],
+          "sets_local": [
+            [
+              6,
+              2
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Daniel Muro",
+            "Eddy Martinez"
+          ],
+          "visitor_players": [
+            "Hugo Novelli",
+            "Victor Salas"
+          ],
+          "sets_local": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Hector Montero",
+            "Edgar Sanchez"
+          ],
+          "visitor_players": [
+            "Jose Araujo",
+            "Ernesto Marques"
+          ],
+          "sets_local": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Arturo Guevara",
+            "Juan Francisco Perez"
+          ],
+          "visitor_players": [
+            "Luis Carlos Mejias",
+            "Luis Boada"
+          ],
+          "sets_local": [
+            [
+              7,
+              6
+            ],
+            [
+              7,
+              5
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Andres Lares",
+            "Hugo Barboza"
+          ],
+          "visitor_players": [
+            "Jesus Aristimuño",
+            "Edgar Suarez"
+          ],
+          "sets_local": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
         }
       ]
     },
@@ -15331,42 +15445,38 @@
       ]
     },
     {
-      "id": "01a0868d-930e-72ec-b3fe-592c074d0d4f",
+      "id": "01a08680-f7c0-712c-acbc-c5b91b30250e",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
       "round": "Jornada 2",
       "is_playoff": true,
       "bracket_stage": "Jornada 2",
       "status": "completed",
-      "venue_name": "Monteclaro",
+      "venue_name": "La Cinta",
       "date": "2026-09-20",
-      "local_team": "Monteclaro",
-      "visitor_team": "Pan de Azucar C",
-      "local_score": 2,
+      "local_team": "Academia Grand Slam",
+      "visitor_team": "Coronado A",
+      "local_score": 0,
       "visitor_score": 3,
       "doubles": [
         {
           "pos": "D1",
           "local_players": [
-            "Juancarlos Lares",
-            "Anderson Partidas"
+            "Alejandro Obadia",
+            "Edgar Rodriguez"
           ],
           "visitor_players": [
-            "Jose Goncalvez",
-            "Michael Sosa"
+            "Giovanni Belli",
+            "Daniel López"
           ],
           "sets_local": [
             [
-              6,
-              4
+              5,
+              7
             ],
             [
               1,
               6
-            ],
-            [
-              5,
-              10
             ]
           ],
           "walkover": false,
@@ -15375,17 +15485,45 @@
         {
           "pos": "D2",
           "local_players": [
-            "Victor Masso",
-            "Angel San Juan"
+            "Victor Garcia",
+            "Leonel Acevedo"
           ],
           "visitor_players": [
-            "Jose Antonio Zambrano",
-            "Luis Caraballo"
+            "Por definir",
+            "Por definir"
+          ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Enmanuel Barreto",
+            "Kenneth Sanchez"
+          ],
+          "visitor_players": [
+            "Por definir",
+            "Por definir"
+          ],
+          "sets_local": [],
+          "walkover": false,
+          "winner_side": null
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Jose Guiñan",
+            "Freddy Marrero"
+          ],
+          "visitor_players": [
+            "Udon Yepes",
+            "Pedro Garcia"
           ],
           "sets_local": [
             [
-              6,
-              7
+              4,
+              6
             ],
             [
               7,
@@ -15400,81 +15538,27 @@
           "winner_side": "visitor"
         },
         {
-          "pos": "D3",
+          "pos": "D5",
           "local_players": [
-            "Julián Brito",
-            "Gabriel Pachon"
+            "Enrique Bastidas",
+            "Isrrael Vergara"
           ],
           "visitor_players": [
-            "Jonathan Marini",
-            "Leonardo Rangel"
+            "Rafael Rodriguez",
+            "Rafael Crespo"
           ],
           "sets_local": [
             [
-              4,
+              2,
               6
             ],
             [
-              6,
-              3
-            ],
-            [
-              5,
-              10
+              2,
+              6
             ]
           ],
           "walkover": false,
           "winner_side": "visitor"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Joao Figueira",
-            "Ruben Rojas"
-          ],
-          "visitor_players": [
-            "Cesar Brito",
-            "Miguel La Rosa"
-          ],
-          "sets_local": [
-            [
-              3,
-              6
-            ],
-            [
-              6,
-              1
-            ],
-            [
-              10,
-              5
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Arturo Ornes",
-            "Donaldo Arenas"
-          ],
-          "visitor_players": [
-            "Amaru Araujo",
-            "Carlos Azocar"
-          ],
-          "sets_local": [
-            [
-              6,
-              4
-            ],
-            [
-              6,
-              4
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
         }
       ]
     },
@@ -15751,38 +15835,42 @@
       ]
     },
     {
-      "id": "01a08680-f7c0-712c-acbc-c5b91b30250e",
+      "id": "01a0868d-930e-72ec-b3fe-592c074d0d4f",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
       "round": "Jornada 2",
       "is_playoff": true,
       "bracket_stage": "Jornada 2",
       "status": "completed",
-      "venue_name": "La Cinta",
+      "venue_name": "Monteclaro",
       "date": "2026-09-20",
-      "local_team": "Academia Grand Slam",
-      "visitor_team": "Coronado A",
-      "local_score": 0,
+      "local_team": "Monteclaro",
+      "visitor_team": "Pan de Azucar C",
+      "local_score": 2,
       "visitor_score": 3,
       "doubles": [
         {
           "pos": "D1",
           "local_players": [
-            "Alejandro Obadia",
-            "Edgar Rodriguez"
+            "Juancarlos Lares",
+            "Anderson Partidas"
           ],
           "visitor_players": [
-            "Giovanni Belli",
-            "Daniel López"
+            "Jose Goncalvez",
+            "Michael Sosa"
           ],
           "sets_local": [
             [
-              5,
-              7
+              6,
+              4
             ],
             [
               1,
               6
+            ],
+            [
+              5,
+              10
             ]
           ],
           "walkover": false,
@@ -15791,45 +15879,17 @@
         {
           "pos": "D2",
           "local_players": [
-            "Victor Garcia",
-            "Leonel Acevedo"
+            "Victor Masso",
+            "Angel San Juan"
           ],
           "visitor_players": [
-            "Por definir",
-            "Por definir"
-          ],
-          "sets_local": [],
-          "walkover": false,
-          "winner_side": null
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Enmanuel Barreto",
-            "Kenneth Sanchez"
-          ],
-          "visitor_players": [
-            "Por definir",
-            "Por definir"
-          ],
-          "sets_local": [],
-          "walkover": false,
-          "winner_side": null
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Jose Guiñan",
-            "Freddy Marrero"
-          ],
-          "visitor_players": [
-            "Udon Yepes",
-            "Pedro Garcia"
+            "Jose Antonio Zambrano",
+            "Luis Caraballo"
           ],
           "sets_local": [
             [
-              4,
-              6
+              6,
+              7
             ],
             [
               7,
@@ -15844,113 +15904,27 @@
           "winner_side": "visitor"
         },
         {
-          "pos": "D5",
+          "pos": "D3",
           "local_players": [
-            "Enrique Bastidas",
-            "Isrrael Vergara"
+            "Julián Brito",
+            "Gabriel Pachon"
           ],
           "visitor_players": [
-            "Rafael Rodriguez",
-            "Rafael Crespo"
+            "Jonathan Marini",
+            "Leonardo Rangel"
           ],
           "sets_local": [
             [
-              2,
+              4,
               6
             ],
-            [
-              2,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        }
-      ]
-    },
-    {
-      "id": "01a0868d-447f-7282-a0c6-9e1ad5872992",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 2",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 2",
-      "status": "completed",
-      "venue_name": "El Laguito",
-      "date": "2026-09-20",
-      "local_team": "FVT - ENT",
-      "visitor_team": "Club Tanaguarena",
-      "local_score": 3,
-      "visitor_score": 2,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Eduardo Michelena",
-            "Carlos Mercado"
-          ],
-          "visitor_players": [
-            "Jose Fernandez",
-            "Felix Miranda"
-          ],
-          "sets_local": [
-            [
-              6,
-              7
-            ],
-            [
-              6,
-              4
-            ],
-            [
-              10,
-              4
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Alberto Sonnessa",
-            "Jose Miguel Vera"
-          ],
-          "visitor_players": [
-            "Alexander Hernandez",
-            "Marcos Rojas"
-          ],
-          "sets_local": [
             [
               6,
               3
             ],
             [
-              6,
-              4
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "local"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Hengell Blanco",
-            "Jorge Puerta"
-          ],
-          "visitor_players": [
-            "Alexis Estevez",
-            "Angelo De Girolamo"
-          ],
-          "sets_local": [
-            [
-              0,
-              6
-            ],
-            [
-              4,
-              6
+              5,
+              10
             ]
           ],
           "walkover": false,
@@ -15959,35 +15933,39 @@
         {
           "pos": "D4",
           "local_players": [
-            "Fernando Yibirin",
-            "Gustavo Segovia"
+            "Joao Figueira",
+            "Ruben Rojas"
           ],
           "visitor_players": [
-            "Enrique Calzadilla",
-            "Franco Esposito"
+            "Cesar Brito",
+            "Miguel La Rosa"
           ],
           "sets_local": [
             [
-              5,
-              7
+              3,
+              6
             ],
             [
-              4,
-              6
+              6,
+              1
+            ],
+            [
+              10,
+              5
             ]
           ],
           "walkover": false,
-          "winner_side": "visitor"
+          "winner_side": "local"
         },
         {
           "pos": "D5",
           "local_players": [
-            "Alben Francisquez",
-            "Yosandel Guanare"
+            "Arturo Ornes",
+            "Donaldo Arenas"
           ],
           "visitor_players": [
-            "Jose Francisco del Castillo",
-            "Cesar Rodriguez"
+            "Amaru Araujo",
+            "Carlos Azocar"
           ],
           "sets_local": [
             [
@@ -15996,7 +15974,7 @@
             ],
             [
               6,
-              0
+              4
             ]
           ],
           "walkover": false,
@@ -16273,6 +16251,142 @@
           ],
           "walkover": false,
           "winner_side": "visitor"
+        }
+      ]
+    },
+    {
+      "id": "01a0868d-447f-7282-a0c6-9e1ad5872992",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 2",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 2",
+      "status": "completed",
+      "venue_name": "El Laguito",
+      "date": "2026-09-20",
+      "local_team": "FVT - ENT",
+      "visitor_team": "Club Tanaguarena",
+      "local_score": 3,
+      "visitor_score": 2,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Eduardo Michelena",
+            "Carlos Mercado"
+          ],
+          "visitor_players": [
+            "Jose Fernandez",
+            "Felix Miranda"
+          ],
+          "sets_local": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              4
+            ],
+            [
+              10,
+              4
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Alberto Sonnessa",
+            "Jose Miguel Vera"
+          ],
+          "visitor_players": [
+            "Alexander Hernandez",
+            "Marcos Rojas"
+          ],
+          "sets_local": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Hengell Blanco",
+            "Jorge Puerta"
+          ],
+          "visitor_players": [
+            "Alexis Estevez",
+            "Angelo De Girolamo"
+          ],
+          "sets_local": [
+            [
+              0,
+              6
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Fernando Yibirin",
+            "Gustavo Segovia"
+          ],
+          "visitor_players": [
+            "Enrique Calzadilla",
+            "Franco Esposito"
+          ],
+          "sets_local": [
+            [
+              5,
+              7
+            ],
+            [
+              4,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Alben Francisquez",
+            "Yosandel Guanare"
+          ],
+          "visitor_players": [
+            "Jose Francisco del Castillo",
+            "Cesar Rodriguez"
+          ],
+          "sets_local": [
+            [
+              6,
+              4
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
         }
       ]
     },
@@ -16561,138 +16675,138 @@
       ]
     },
     {
-      "id": "01a0868a-9edd-72bf-b38b-d32132d12926",
+      "id": "01a0867f-7a9b-734d-81d7-7da78fe24849",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
       "round": "Jornada 1",
       "is_playoff": true,
       "bracket_stage": "Jornada 1",
       "status": "completed",
-      "venue_name": "El Dorado",
+      "venue_name": "Pan de Azucar",
       "date": "2026-09-13",
-      "local_team": "Dorado Country Club A",
-      "visitor_team": "Club Tanaguarena",
-      "local_score": 5,
-      "visitor_score": 0,
+      "local_team": "Pan de Azucar B",
+      "visitor_team": "Coronado A",
+      "local_score": 0,
+      "visitor_score": 5,
       "doubles": [
         {
           "pos": "D1",
           "local_players": [
-            "Antonio Maiorano",
-            "Orangel Perez"
+            "Otto Winnen",
+            "Alejandro Muñoz"
           ],
           "visitor_players": [
-            "Alexander Hernandez",
-            "Marcos Rojas"
+            "Udon Yepes",
+            "Tomas Montana"
           ],
           "sets_local": [
             [
-              6,
-              3
+              2,
+              6
             ],
             [
               6,
               1
+            ],
+            [
+              8,
+              10
             ]
           ],
           "walkover": false,
-          "winner_side": "local"
+          "winner_side": "visitor"
         },
         {
           "pos": "D2",
           "local_players": [
-            "Anthony Sanchez",
-            "Luis Jr Tortabu"
+            "Humberto Pisapia",
+            "Franco Guerrera"
           ],
           "visitor_players": [
-            "Felix Miranda",
-            "Jose Luis Ramirez"
+            "Rafael Rodriguez",
+            "Ernesto Giannattasio"
           ],
           "sets_local": [
             [
-              6,
-              4
+              2,
+              6
             ],
             [
-              6,
-              1
+              1,
+              6
             ]
           ],
           "walkover": false,
-          "winner_side": "local"
+          "winner_side": "visitor"
         },
         {
           "pos": "D3",
           "local_players": [
-            "Andres Hernandez",
-            "Giovanni Sutera"
+            "Leonardo Izturiz",
+            "Oswald Winnen"
           ],
           "visitor_players": [
-            "Alcides Sardiña",
-            "Jose Fernandez"
+            "Gustavo Basalo",
+            "Daniel López"
           ],
           "sets_local": [
             [
-              3,
+              4,
               6
             ],
             [
-              6,
-              4
-            ],
-            [
-              10,
+              2,
               6
             ]
           ],
           "walkover": false,
-          "winner_side": "local"
+          "winner_side": "visitor"
         },
         {
           "pos": "D4",
           "local_players": [
-            "Jesus Camacho",
-            "Eliezer Martinez"
+            "Felian Pereira",
+            "Jesus Medina"
           ],
           "visitor_players": [
-            "Jose Francisco del Castillo",
-            "Franco Esposito"
+            "Wilmer Valera",
+            "Francisco Gonzalez"
           ],
           "sets_local": [
             [
-              6,
-              3
+              5,
+              7
             ],
             [
-              6,
-              3
+              2,
+              6
             ]
           ],
           "walkover": false,
-          "winner_side": "local"
+          "winner_side": "visitor"
         },
         {
           "pos": "D5",
           "local_players": [
-            "Carlos Grillet",
-            "Ronald Mesa"
+            "Eduardo Castillo",
+            "Sari Raniolo"
           ],
           "visitor_players": [
-            "Angelo De Girolamo",
-            "Alexis Estevez"
+            "Jose Daniel Guilarte",
+            "Andres Hernandez"
           ],
           "sets_local": [
             [
-              6,
-              3
+              4,
+              6
             ],
             [
-              6,
-              3
+              1,
+              6
             ]
           ],
           "walkover": false,
-          "winner_side": "local"
+          "winner_side": "visitor"
         }
       ]
     },
@@ -16837,297 +16951,29 @@
       ]
     },
     {
-      "id": "01a0867f-7a9b-734d-81d7-7da78fe24849",
+      "id": "01a0868a-9edd-72bf-b38b-d32132d12926",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
       "round": "Jornada 1",
       "is_playoff": true,
       "bracket_stage": "Jornada 1",
       "status": "completed",
-      "venue_name": "Pan de Azucar",
+      "venue_name": "El Dorado",
       "date": "2026-09-13",
-      "local_team": "Pan de Azucar B",
-      "visitor_team": "Coronado A",
-      "local_score": 0,
-      "visitor_score": 5,
+      "local_team": "Dorado Country Club A",
+      "visitor_team": "Club Tanaguarena",
+      "local_score": 5,
+      "visitor_score": 0,
       "doubles": [
         {
           "pos": "D1",
           "local_players": [
-            "Otto Winnen",
-            "Alejandro Muñoz"
+            "Antonio Maiorano",
+            "Orangel Perez"
           ],
           "visitor_players": [
-            "Udon Yepes",
-            "Tomas Montana"
-          ],
-          "sets_local": [
-            [
-              2,
-              6
-            ],
-            [
-              6,
-              1
-            ],
-            [
-              8,
-              10
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Humberto Pisapia",
-            "Franco Guerrera"
-          ],
-          "visitor_players": [
-            "Rafael Rodriguez",
-            "Ernesto Giannattasio"
-          ],
-          "sets_local": [
-            [
-              2,
-              6
-            ],
-            [
-              1,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Leonardo Izturiz",
-            "Oswald Winnen"
-          ],
-          "visitor_players": [
-            "Gustavo Basalo",
-            "Daniel López"
-          ],
-          "sets_local": [
-            [
-              4,
-              6
-            ],
-            [
-              2,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Felian Pereira",
-            "Jesus Medina"
-          ],
-          "visitor_players": [
-            "Wilmer Valera",
-            "Francisco Gonzalez"
-          ],
-          "sets_local": [
-            [
-              5,
-              7
-            ],
-            [
-              2,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Eduardo Castillo",
-            "Sari Raniolo"
-          ],
-          "visitor_players": [
-            "Jose Daniel Guilarte",
-            "Andres Hernandez"
-          ],
-          "sets_local": [
-            [
-              4,
-              6
-            ],
-            [
-              1,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        }
-      ]
-    },
-    {
-      "id": "01a0867f-194f-734a-9e87-ddd59e805e70",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 1",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 1",
-      "status": "completed",
-      "venue_name": "La Cinta",
-      "date": "2026-09-13",
-      "local_team": "Academia Grand Slam",
-      "visitor_team": "Banana Splits",
-      "local_score": 0,
-      "visitor_score": 5,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Alejandro Obadia",
-            "Edgar Rodriguez"
-          ],
-          "visitor_players": [
-            "German Parra",
-            "Jorge Jraige"
-          ],
-          "sets_local": [
-            [
-              3,
-              6
-            ],
-            [
-              5,
-              7
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D2",
-          "local_players": [
-            "Gerardo Rosas",
-            "Ramon Fuenmayor"
-          ],
-          "visitor_players": [
-            "Enrique Salas",
-            "Oswaldo Este"
-          ],
-          "sets_local": [
-            [
-              2,
-              6
-            ],
-            [
-              3,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D3",
-          "local_players": [
-            "Jose Guiñan",
-            "Isrrael Vergara"
-          ],
-          "visitor_players": [
-            "Gustavo Rubio",
-            "Camilo Iribarren"
-          ],
-          "sets_local": [
-            [
-              4,
-              6
-            ],
-            [
-              3,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "José Chacón",
-            "Freddy Marrero"
-          ],
-          "visitor_players": [
-            "Raul Soules",
-            "Alejandro Chumaceiro"
-          ],
-          "sets_local": [
-            [
-              1,
-              6
-            ],
-            [
-              2,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D5",
-          "local_players": [
-            "Enmanuel Barreto",
-            "Kenneth Sanchez"
-          ],
-          "visitor_players": [
-            "Ivan A Guzman",
-            "Jorge Jr Jraige"
-          ],
-          "sets_local": [
-            [
-              4,
-              6
-            ],
-            [
-              1,
-              6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        }
-      ]
-    },
-    {
-      "id": "01a0868a-3e12-728e-8f06-1b5fadd0ae32",
-      "season": "TOL 2026",
-      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
-      "round": "Jornada 1",
-      "is_playoff": true,
-      "bracket_stage": "Jornada 1",
-      "status": "completed",
-      "venue_name": "El Laguito",
-      "date": "2026-09-13",
-      "local_team": "Andrew Tennis A",
-      "visitor_team": "Cumbres A",
-      "local_score": 4,
-      "visitor_score": 1,
-      "doubles": [
-        {
-          "pos": "D1",
-          "local_players": [
-            "Marco Parra",
-            "Ruben Gonzalez"
-          ],
-          "visitor_players": [
-            "Luis Da Silva",
-            "Luis Felipe Cabrera"
+            "Alexander Hernandez",
+            "Marcos Rojas"
           ],
           "sets_local": [
             [
@@ -17136,7 +16982,7 @@
             ],
             [
               6,
-              3
+              1
             ]
           ],
           "walkover": false,
@@ -17145,21 +16991,21 @@
         {
           "pos": "D2",
           "local_players": [
-            "Jesus Melchor",
-            "Pedro Garcia"
+            "Anthony Sanchez",
+            "Luis Jr Tortabu"
           ],
           "visitor_players": [
-            "Hans Sahmkow",
-            "Hector Oliva"
+            "Felix Miranda",
+            "Jose Luis Ramirez"
           ],
           "sets_local": [
             [
               6,
-              0
+              4
             ],
             [
               6,
-              2
+              1
             ]
           ],
           "walkover": false,
@@ -17168,44 +17014,21 @@
         {
           "pos": "D3",
           "local_players": [
-            "Ivan Soto",
-            "Leonardo Machin"
+            "Andres Hernandez",
+            "Giovanni Sutera"
           ],
           "visitor_players": [
-            "Petter Alvarez",
-            "Enrique Henriquez"
+            "Alcides Sardiña",
+            "Jose Fernandez"
           ],
           "sets_local": [
-            [
-              1,
-              6
-            ],
             [
               3,
               6
-            ]
-          ],
-          "walkover": false,
-          "winner_side": "visitor"
-        },
-        {
-          "pos": "D4",
-          "local_players": [
-            "Efrain Cerrada",
-            "Rafael Coronado"
-          ],
-          "visitor_players": [
-            "Veiker Herrera",
-            "Eduardo Baquero"
-          ],
-          "sets_local": [
-            [
-              5,
-              7
             ],
             [
               6,
-              1
+              4
             ],
             [
               10,
@@ -17216,14 +17039,37 @@
           "winner_side": "local"
         },
         {
-          "pos": "D5",
+          "pos": "D4",
           "local_players": [
-            "Humberto Garcia",
-            "Dino Digeovachino"
+            "Jesus Camacho",
+            "Eliezer Martinez"
           ],
           "visitor_players": [
-            "Victor Garofalo",
-            "Mario Bersani"
+            "Jose Francisco del Castillo",
+            "Franco Esposito"
+          ],
+          "sets_local": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Carlos Grillet",
+            "Ronald Mesa"
+          ],
+          "visitor_players": [
+            "Angelo De Girolamo",
+            "Alexis Estevez"
           ],
           "sets_local": [
             [
@@ -17377,6 +17223,138 @@
       ]
     },
     {
+      "id": "01a0867f-194f-734a-9e87-ddd59e805e70",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 1",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 1",
+      "status": "completed",
+      "venue_name": "La Cinta",
+      "date": "2026-09-13",
+      "local_team": "Academia Grand Slam",
+      "visitor_team": "Banana Splits",
+      "local_score": 0,
+      "visitor_score": 5,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Alejandro Obadia",
+            "Edgar Rodriguez"
+          ],
+          "visitor_players": [
+            "German Parra",
+            "Jorge Jraige"
+          ],
+          "sets_local": [
+            [
+              3,
+              6
+            ],
+            [
+              5,
+              7
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Gerardo Rosas",
+            "Ramon Fuenmayor"
+          ],
+          "visitor_players": [
+            "Enrique Salas",
+            "Oswaldo Este"
+          ],
+          "sets_local": [
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Jose Guiñan",
+            "Isrrael Vergara"
+          ],
+          "visitor_players": [
+            "Gustavo Rubio",
+            "Camilo Iribarren"
+          ],
+          "sets_local": [
+            [
+              4,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "José Chacón",
+            "Freddy Marrero"
+          ],
+          "visitor_players": [
+            "Raul Soules",
+            "Alejandro Chumaceiro"
+          ],
+          "sets_local": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Enmanuel Barreto",
+            "Kenneth Sanchez"
+          ],
+          "visitor_players": [
+            "Ivan A Guzman",
+            "Jorge Jr Jraige"
+          ],
+          "sets_local": [
+            [
+              4,
+              6
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        }
+      ]
+    },
+    {
       "id": "01a0867f-fef7-7258-8d76-6319cb09b3c3",
       "season": "TOL 2026",
       "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
@@ -17513,6 +17491,142 @@
           ],
           "walkover": false,
           "winner_side": "visitor"
+        }
+      ]
+    },
+    {
+      "id": "01a0868a-3e12-728e-8f06-1b5fadd0ae32",
+      "season": "TOL 2026",
+      "phase": "{'type': 'group_stage', 'is_elimination': False, 'round': None}",
+      "round": "Jornada 1",
+      "is_playoff": true,
+      "bracket_stage": "Jornada 1",
+      "status": "completed",
+      "venue_name": "El Laguito",
+      "date": "2026-09-13",
+      "local_team": "Andrew Tennis A",
+      "visitor_team": "Cumbres A",
+      "local_score": 4,
+      "visitor_score": 1,
+      "doubles": [
+        {
+          "pos": "D1",
+          "local_players": [
+            "Marco Parra",
+            "Ruben Gonzalez"
+          ],
+          "visitor_players": [
+            "Luis Da Silva",
+            "Luis Felipe Cabrera"
+          ],
+          "sets_local": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D2",
+          "local_players": [
+            "Jesus Melchor",
+            "Pedro Garcia"
+          ],
+          "visitor_players": [
+            "Hans Sahmkow",
+            "Hector Oliva"
+          ],
+          "sets_local": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D3",
+          "local_players": [
+            "Ivan Soto",
+            "Leonardo Machin"
+          ],
+          "visitor_players": [
+            "Petter Alvarez",
+            "Enrique Henriquez"
+          ],
+          "sets_local": [
+            [
+              1,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "visitor"
+        },
+        {
+          "pos": "D4",
+          "local_players": [
+            "Efrain Cerrada",
+            "Rafael Coronado"
+          ],
+          "visitor_players": [
+            "Veiker Herrera",
+            "Eduardo Baquero"
+          ],
+          "sets_local": [
+            [
+              5,
+              7
+            ],
+            [
+              6,
+              1
+            ],
+            [
+              10,
+              6
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
+        },
+        {
+          "pos": "D5",
+          "local_players": [
+            "Humberto Garcia",
+            "Dino Digeovachino"
+          ],
+          "visitor_players": [
+            "Victor Garofalo",
+            "Mario Bersani"
+          ],
+          "sets_local": [
+            [
+              6,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "walkover": false,
+          "winner_side": "local"
         }
       ]
     },
@@ -74875,36 +74989,5 @@
       ]
     }
   ],
-  "upcoming_playoffs": [
-    {
-      "id": "01a2058b-f58a-72cc-b781-f8ae335e1ef6",
-      "season": "TOL 2026",
-      "phase": "Playoffs · Final",
-      "round": "Final",
-      "is_playoff": true,
-      "bracket_stage": "Final",
-      "status": "pending",
-      "venue_name": "San Luis",
-      "date": "2026-11-29",
-      "local_team": "Pan de Azucar C",
-      "visitor_team": "Coronado A",
-      "local_score": 0,
-      "visitor_score": 0
-    },
-    {
-      "id": "01a2058b-f5b0-76e1-a3bb-137fe466b812",
-      "season": "TOL 2026",
-      "phase": "Playoffs · 3er Lugar",
-      "round": "3er Lugar",
-      "is_playoff": true,
-      "bracket_stage": "3er Lugar",
-      "status": "pending",
-      "venue_name": "El Laguito",
-      "date": "Por confir",
-      "local_team": "Andrew Tennis A",
-      "visitor_team": "Monteclaro",
-      "local_score": 0,
-      "visitor_score": 0
-    }
-  ]
+  "upcoming_playoffs": []
 }
